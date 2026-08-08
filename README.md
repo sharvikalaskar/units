@@ -14,7 +14,7 @@ centimeter, and millimeter.**
 | 4 | Meter  |
 | 5 | Deci   |
 | 6 | Centi  |
-| 7 | Mili   |
+| 7 | Mili   | 
 
 ## How It Works
 
